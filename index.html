@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b12">
+<title>Project Sohom 20 — A Universe Made for You</title>
+<style>
+:root{--bg:#100b12;--panel:#1b121d;--panel2:#241522;--red:#a82d42;--gold:#e7c27a;--cream:#f6e9d6;--muted:#c7b5b7;--line:#51303b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#3a1726 0,transparent 34%),radial-gradient(circle at 0% 40%,#24142d 0,transparent 35%),var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif}button{font:inherit;cursor:pointer}.wrap{max-width:1050px;margin:auto;padding:22px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 20px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"✦";position:absolute;color:#e7c27a55;font-size:80px;animation:float 6s ease-in-out infinite}.hero:before{top:14%;left:12%}.hero:after{bottom:15%;right:13%;animation-delay:2s}@keyframes float{50%{transform:translateY(-18px) rotate(20deg)}}h1{font-size:clamp(42px,9vw,88px);line-height:.98;margin:18px 0;color:var(--gold);font-weight:normal}h2{font-size:clamp(28px,5vw,42px);font-weight:normal;color:var(--gold);margin:8px 0 18px}h3{color:var(--gold);font-size:22px;font-weight:normal;margin:8px 0}p{line-height:1.7;color:var(--muted)}.lead{max-width:650px;margin:18px auto 28px;font-size:18px}.btn{display:inline-block;border:1px solid var(--gold);color:var(--cream);background:linear-gradient(135deg,#722338,#351726);padding:13px 20px;border-radius:999px;margin:6px;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px #0008}.btn.secondary{background:transparent;border-color:var(--line)}.nav{position:sticky;top:0;z-index:10;background:#100b12eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow:auto;padding:10px max(14px,calc((100vw - 1050px)/2))}.nav a{color:var(--muted);text-decoration:none;white-space:nowrap;font:12px Arial,sans-serif;padding:9px 12px;border-radius:30px}.nav a:hover{background:#3a202b;color:var(--gold)}section{padding:65px 0;border-bottom:1px solid #51303b88}.center{text-align:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:linear-gradient(145deg,#261722,#171019);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 14px 40px #0003}.tag{font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;color:var(--cream)}.timeline{max-width:720px;margin:30px auto}.event{border-left:1px solid var(--gold);padding:0 0 28px 24px;position:relative}.event:before{content:"";position:absolute;left:-5px;top:5px;width:9px;height:9px;border-radius:50%;background:var(--gold)}.date{font:11px Arial,sans-serif;letter-spacing:.15em;color:var(--gold)}.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:linear-gradient(135deg,#422333,#171019);border:1px dashed #9c6b70;display:block;color:#e9d5c5;text-align:center}.photo-note{font:11px Arial,sans-serif;color:#a98f96;margin-top:7px}.lock{font-size:42px}.hidden-content{display:none}.reveal{display:block!important}.mission{min-height:190px}.mission button{margin-top:12px}.pill{display:inline-block;padding:6px 10px;border:1px solid var(--line);border-radius:30px;color:var(--gold);font:10px Arial,sans-serif}.letter{background:#eee0c8;color:#38232a;padding:28px;border-radius:4px;box-shadow:5px 8px 0 #0005;max-width:760px;margin:20px auto;transform:rotate(-.4deg)}.letter p{color:#49343a}.letter h3{color:#7c283a}.progress{height:7px;background:#49303b;border-radius:20px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:.3s}.quiz-option{display:block;width:100%;text-align:left;background:#21151f;border:1px solid var(--line);color:var(--cream);padding:13px;border-radius:10px;margin:8px 0}.quiz-option:hover{border-color:var(--gold)}.envelopes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.env{padding:18px 8px;border:1px solid var(--line);background:#291724;border-radius:12px;color:var(--gold);font-size:22px}.env small{display:block;font:10px Arial,sans-serif;color:var(--muted);margin-top:5px}.modal{position:fixed;inset:0;background:#08050beF;display:none;place-items:center;z-index:30;padding:20px}.modal.show{display:grid}.modalbox{max-width:520px;width:100%;background:#241522;border:1px solid var(--gold);padding:28px;border-radius:18px;text-align:center}.footer{text-align:center;padding:50px 15px;color:#9e8790;font:11px Arial,sans-serif;letter-spacing:.1em}.small{font:12px Arial,sans-serif;color:#a98f96}.divider{color:var(--gold);letter-spacing:.5em;margin:18px 0}@media(max-width:520px){.wrap{padding:16px}.envelopes{grid-template-columns:repeat(2,1fr)}section{padding:48px 0}.nav a{padding:8px}.hero{min-height:85vh}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div>
+  <div class="eyebrow">Stark Industries presents · A classified birthday experience</div>
+  <h1>PROJECT<br>SOHOM <span style="color:#f6e9d6">20</span></h1>
+  <div class="divider">✦ ✧ ✦</div>
+  <p class="lead">One boy. Twenty years. Three months of us.<br>A little universe, made by your favourite girl.</p>
+  <p class="small">AUTHORISED PERSONNEL ONLY · SUBJECT: SOHOM</p>
+  <button class="btn" onclick="enterExperience()">ACCESS THE FILES</button>
+  <p class="small">Best experienced with sound on, but sound is optional.</p>
+ </div>
+</header>
+<nav class="nav">
+ <a href="#briefing">Briefing</a><a href="#timeline">Our story</a><a href="#missions">Avengers</a><a href="#north">The North</a><a href="#college">College map</a><a href="#game">20 levels</a><a href="#letters">Letters</a><a href="#envelopes">Envelopes</a><a href="#finale">Finale</a>
+</nav>
+<main class="wrap">
+<section id="briefing" class="center">
+ <div class="eyebrow">File 001 · Mission briefing</div><h2>Agent, this one's about you.</h2>
+ <p class="lead">A very important person has officially entered his twentieth year. The mission is simple: celebrate him, remind him how loved he is, and make him smile in at least twenty different ways.</p>
+ <div class="grid">
+  <article class="card"><div class="tag">Subject</div><h3>Sohom</h3><p>Also known as Bubbu, Babagrill, the King in the North, and professional girlfriend-rage-baiter.</p></article>
+  <article class="card"><div class="tag">Threat assessment</div><h3>Extremely lovable</h3><p>Known offences include stealing hands under desks, excessive tickling, and being unfairly cute.</p></article>
+  <article class="card"><div class="tag">Mission status</div><h3>Forever ongoing</h3><p>Objective: remind this boy that he is cherished exactly as he is.</p></article>
+ </div>
+</section>
+<section id="timeline">
+ <div class="center"><div class="eyebrow">The origin story</div><h2>Before there was an us.</h2><p class="lead">Two classmates. A few conversations. A thousand little moments that slowly became our story.</p></div>
+ <div class="timeline">
+  <div class="event"><div class="date">14 AUGUST 2026</div><h3>The first encounter</h3><p>We met in college as ordinary classmates. Neither of us knew how much this date would come to mean.</p></div>
+  <div class="event"><div class="date">AROUND 19 AUGUST 2026</div><h3>Somewhere between classmates and close friends</h3><p>We started talking properly. And apparently, someone had already decided I was special. (Girl math noticed.)</p></div>
+  <div class="event"><div class="date">12 SEPTEMBER 2026</div><h3>The confession</h3><p>You finally said what your efforts had been quietly telling me.</p></div>
+  <div class="event"><div class="date">29 SEPTEMBER 2026</div><h3>The beginning of us</h3><p>Hostel canteen. I said yes. Our first kiss. The day our story officially became ours.</p></div>
+  <div class="event"><div class="date">29 DECEMBER 2026</div><h3>Three months of us</h3><p>Three months down. So many more memories waiting for us.</p></div>
+ </div>
+</section>
+<section id="missions">
+ <div class="center"><div class="eyebrow">Avengers initiative · Three missions</div><h2>Choose your mission.</h2><p class="lead">Complete the three files to unlock a message from your girl.</p></div>
+ <div class="grid">
+  <article class="card mission"><div class="tag">Mission 01 · Stark protocol</div><h3>20 things that make you you</h3><p>Twenty reasons I admire you. Not just the big things. The tiny things too.</p><button class="btn" onclick="reveal('stark')">Open file</button><div id="stark" class="hidden-content"><p>01. Your eyes. 02. Your face. 03. Your clinginess. 04. Your goofy humour. 05. Your soft heart. 06. Your efforts. 07. Your dramatic side. 08. Your laugh. 09. Your little habits. 10. The way you make time for me. 11. Your honesty. 12. Your affection. 13. Your ambition. 14. Your kindness. 15. Your patience. 16. Your hugs. 17. Your smile. 18. Your loyalty. 19. The way you are unapologetically you. 20. Simply because you're you.</p><p class="small">Replace or expand these with your own specific reasons.</p></div></article>
+  <article class="card mission"><div class="tag">Mission 02 · Captain's file</div><h3>What I see in you</h3><p>A little reminder of the qualities you might sometimes forget you have.</p><button class="btn" onclick="reveal('cap')">Open file</button><div id="cap" class="hidden-content"><p>I see someone worth being proud of. Someone who deserves tenderness, patience, loyalty and the kind of love that doesn't make him question his worth. You don't have to be perfect to be loved. You don't have to hide the parts of yourself you find difficult. I want to know all of you.</p></div></article>
+  <article class="card mission"><div class="tag">Mission 03 · Friendly neighbourhood Spider-Man</div><h3>Relationship security check</h3><p>Let's see whether the subject remembers the evidence.</p><button class="btn" onclick="document.getElementById('game').scrollIntoView()">Start quiz</button></article>
+ </div>
+</section>
+<section id="north">
+ <div class="center"><div class="eyebrow">A royal proclamation from the North</div><h2>The King in the North.</h2><p class="lead">For the boy who wanted Jon Snow's hair and somehow became king of my heart.</p></div>
+ <div class="letter"><div class="tag">By order of the crown · House of Us</div><h3 style="font-size:30px">THE NORTH REMEMBERS</h3><p>Let it be known across all seven kingdoms that on this day, Sohom enters his twentieth year.</p><p>He is hereby granted the titles of First of His Name, Protector of My Smiles, Lord of the Goofiness, and King of Stealing My Attention.</p><p>May his road be full of courage, adventures, good people, and the happiness he deserves. May he never forget that he is loved—not for being flawless, but for being entirely himself.</p><p class="quote" style="color:#7c283a">"You know nothing, Jon Snow. But I know one thing: you are loved."</p><p>Signed, with all my love,<br><b>Your girl, his Queen (unofficially, but obviously).</b></p></div>
+</section>
+<section id="college">
+ <div class="center"><div class="eyebrow">The college kingdom</div><h2>Places that remember us.</h2><p class="lead">Tap each location to open its memory. Add your own photos by replacing the image placeholders in this file.</p></div>
+ <div class="grid">
+  <article class="card"><img class="photo" src="YOUR_FIRST_COLLEGE_PHOTO.jpg" alt="Add a college photo"><div class="photo-note">Replace YOUR_FIRST_COLLEGE_PHOTO.jpg with your image filename</div><h3>The first meeting</h3><p>14 August. Just classmates, not knowing the plot twist that was coming.</p></article>
+  <article class="card"><img class="photo" src="YOUR_BAG_MEMORY_PHOTO.jpg" alt="Add a photo from college"><div class="photo-note">Replace YOUR_BAG_MEMORY_PHOTO.jpg</div><h3>The bag incident</h3><p>Before you were mine, you were already taking care of me. "You don't have to carry it."</p></article>
+  <article class="card"><img class="photo" src="YOUR_LAB_PHOTO.jpg" alt="Add a lab photo"><div class="photo-note">Replace YOUR_LAB_PHOTO.jpg</div><h3>Plant Science Lab</h3><p>One sad girl on a chair. One boy coming over to apologise sweetly. Argument: forgotten. Soft spot: permanent.</p></article>
+  <article class="card"><img class="photo" src="YOUR_CANTEEN_PHOTO.jpg" alt="Add a canteen photo"><div class="photo-note">Replace YOUR_CANTEEN_PHOTO.jpg</div><h3>The hostel canteen</h3><p>The place where I accepted you, and where our first kiss happened. 29 September. Our beginning.</p></article>
+ </div>
+ <p class="small center">You can use any relevant photo—or leave the placeholders until you have one. The memories still work.</p>
+</section>
+<section id="game">
+ <div class="center"><div class="eyebrow">Level up · Birthday challenge</div><h2>20 levels for 20 years.</h2><p class="lead">A tiny challenge made for the birthday boy. These first questions are about your story; customise the rest if you want.</p></div>
+ <div class="card" style="max-width:700px;margin:auto">
+  <div class="tag" id="levelLabel">LEVEL 01 / 05</div><div class="progress"><span id="bar"></span></div><h3 id="question">Where did we first meet?</h3><div id="answers"></div><p id="feedback" aria-live="polite"></p><button class="btn" id="next" style="display:none" onclick="nextQuestion()">Next level</button>
+ </div>
+</section>
+<section id="letters">
+ <div class="center"><div class="eyebrow">Personal delivery · From your girl</div><h2>A letter for your twentieth year.</h2></div>
+ <div class="letter"><div class="tag">Open when you turn twenty</div><h3>To my babygirl's favourite boy,</h3>
+ <p>Happy 20th birthday, my bubbu.</p>
+ <p>I wish I could be beside you today, annoy you, hold your hand, steal hugs and celebrate you properly. I hate that distance gets to decide where we are today, but it doesn't get to decide how loved you are.</p>
+ <p>Sometimes I think about how we started: two classmates, a few conversations, your little efforts, the bag you insisted on carrying, the hand-holding, the way you came to make things right in the lab. Tiny moments that became some of my favourite memories.</p>
+ <p>I hope your twenties are kind to you. I hope you grow into everything you dream of becoming. I hope you see the beautiful things in yourself that I see so easily. And when you don't, I hope you remember that you never have to be perfect to deserve love.</p>
+ <p>Thank you for being my person, my favourite distraction, my favourite rage-baiter, and my very own King in the North.</p>
+ <p class="quote" style="color:#7c283a">Out of all the possible timelines, I'm glad this is the one where I met you.</p>
+ <p>Happy birthday, cutie patootie. I love you.</p><p>Always yours,<br><b>Your babygirl ❤️</b></p></div>
+</section>
+<section id="envelopes">
+ <div class="center"><div class="eyebrow">Twenty little things</div><h2>Open an envelope.</h2><p class="lead">Each envelope holds a tiny message. Edit the messages in the JavaScript section near the bottom of this HTML file.</p></div>
+ <div class="envelopes" id="envelopeGrid"></div>
+</section>
+<section id="future" class="center">
+ <div class="eyebrow">A message from the future</div><h2>To us, three months from now.</h2><div class="letter"><h3>Do not open until 29 March 2027</h3><p>Dear future us,</p><p>I hope we have collected more silly stories, more hugs, more pictures, more ordinary days that turn out to be extraordinary. I hope we keep choosing each other, keep learning each other, and keep making room for the little things.</p><p>Whatever has changed, I hope we still laugh at the same ridiculous jokes.</p><p>With love, from December 2026.</p></div>
+</section>
+<section id="finale" class="center">
+ <div class="eyebrow">End of transmission · Beginning of everything</div><h2>Across every universe...</h2>
+ <p class="quote">In one universe, you're Iron Man.<br>In another, you're the King in the North.<br>In ours, you're the boy who carried my bag before he was even my boyfriend.</p>
+ <p class="lead">And in every version of this story, I'm so glad I got to meet you.</p>
+ <div class="divider">✦ ✧ ✦</div>
+ <h1 style="font-size:clamp(38px,8vw,70px)">Happy 20th,<br>my Sohom.</h1>
+ <p class="small">THE END OF THIS FILE. NOT THE END OF OUR STORY.</p>
+ <button class="btn" onclick="confetti()">One last surprise ✦</button><p id="lastMessage"></p>
+</section>
+</main>
+<footer class="footer">MADE WITH LOVE · FOR SOHOM · 30 DECEMBER 2026</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modalbox"><div class="lock">✉️</div><div class="eyebrow">A little message for you</div><h2 id="modalTitle">Envelope 01</h2><p id="modalText"></p><button class="btn" onclick="closeModal()">Close with love</button></div></div>
+<script>
+function enterExperience(){document.getElementById('briefing').scrollIntoView({behavior:'smooth'})}
+function reveal(id){document.getElementById(id).classList.toggle('reveal')}
+const questions=[
+ {q:"Where did we first meet?",a:["At the hostel canteen","In college","At a movie theatre"],correct:1,why:"14 August 2026. Two classmates, one very unexpected story."},
+ {q:"Who confessed first?",a:["Me","Sohom","We confessed together"],correct:1,why:"Sohom did, on 12 September 2026. He made the first move."},
+ {q:"Where did our relationship officially begin?",a:["The classroom","The college gate","The hostel canteen"],correct:2,why:"29 September 2026. The day of our first kiss, too."},
+ {q:"What is one of Sohom's signature phrases?",a:["Winter is coming","I'll be back","I am inevitable"],correct:0,why:"The King in the North has spoken."},
+ {q:"What is his girlfriend's official job?",a:["Professional tickle victim","Chief of loving Sohom","Both of the above"],correct:2,why:"Correct. Lifetime appointment. No resignation allowed."}
+];
+let qi=0,score=0;
+function renderQuestion(){let q=questions[qi];document.getElementById('levelLabel').textContent=`LEVEL ${String(qi+1).padStart(2,'0')} / ${String(questions.length).padStart(2,'0')}`;document.getElementById('question').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('bar').style.width=(qi/questions.length*100)+'%';let box=document.getElementById('answers');box.innerHTML='';q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='quiz-option';b.textContent=a;b.onclick=()=>answer(i);box.appendChild(b)})}
+function answer(i){let q=questions[qi];document.querySelectorAll('.quiz-option').forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.style.borderColor='#e7c27a'});if(i===q.correct)score++;document.getElementById('feedback').textContent=(i===q.correct?'Correct! ':'Not quite! ')+q.why;document.getElementById('next').style.display='inline-block';document.getElementById('next').textContent=qi===questions.length-1?'See result':'Next level'}
+function nextQuestion(){if(qi<questions.length-1){qi++;renderQuestion()}else{document.getElementById('question').textContent=`You scored ${score}/${questions.length}!`;document.getElementById('answers').innerHTML='<p>Achievement unlocked: Certified expert in us. I love you, birthday boy.</p>';document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('bar').style.width='100%'}}
+const envelopeMessages=[
+"Your smile is one of my favourite sights.",
+"You never have to earn my affection.",
+"I love how clingy you are. Yes, even when I'm pretending to complain.",
+"Your eyes. That's the message. Your eyes.",
+"Thank you for making time for me.",
+"Your goofy side makes ordinary days better.",
+"I still think about the first time we held hands.",
+"You were taking care of me before you were even my boyfriend.",
+"I love your dramatic Game of Thrones references.",
+"Please stop tickling me. (I know you won't.)",
+"You deserve gentleness, especially from yourself.",
+"I'm proud of the person you're becoming.",
+"Your little habits are not little to me.",
+"I choose you on the easy days and the difficult ones.",
+"You are allowed to be soft with me.",
+"One day we'll celebrate your birthday together in person.",
+"I hope you never feel alone in your dreams.",
+"Thank you for being my favourite plot twist.",
+"Happy birthday, my King in the North.",
+"One lifetime membership: being my babygirl. Non-transferable."
+];
+const grid=document.getElementById('envelopeGrid');
+envelopeMessages.forEach((m,i)=>{let b=document.createElement('button');b.className='env';b.innerHTML=`✉<small>ENVELOPE ${String(i+1).padStart(2,'0')}</small>`;b.onclick=()=>openModal(i+1,m);grid.appendChild(b)});
+function openModal(n,m){document.getElementById('modalTitle').textContent='Envelope '+String(n).padStart(2,'0');document.getElementById('modalText').textContent=m;document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function confetti(){document.getElementById('lastMessage').textContent='Surprise, bubbu. You are loved more than this little website could ever fit. ❤️';for(let i=0;i<35;i++){let s=document.createElement('span');s.textContent=['✦','♥','✧'][i%3];s.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:-20px;color:${i%2?'#e7c27a':'#e76b83'};font-size:${14+Math.random()*22}px;z-index:40;pointer-events:none;animation:fall ${2+Math.random()*2}s linear forwards`;document.body.appendChild(s);setTimeout(()=>s.remove(),4500)}}
+let style=document.createElement('style');style.textContent='@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}';document.head.appendChild(style);
+renderQuestion();
+</script>
+</body>
+</html>
